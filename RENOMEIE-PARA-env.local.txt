@@ -1,0 +1,13 @@
+SESSION_SECRET=49f130b58649f6b2e91796117998a6c5f7cf4d410d76865837075eeaec1d7a3a
+
+# --- E-mail de confirmacao de cadastro ---
+# Sem essas variaveis, o e-mail de confirmacao NAO e enviado de verdade —
+# ele so aparece no terminal (console.log) onde o "npm run dev" esta
+# rodando, o que ja e suficiente pra testar o fluxo. Pra enviar de fato,
+# preencha os dados de um servidor SMTP real (Gmail, Resend, SendGrid, etc.)
+
+SMTP_HOST=
+SMTP_PORT=
+SMTP_USER=
+SMTP_PASS=
+EMAIL_FROM=ZippyWall <nao-responda@zippywall.com.br>

@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: #0a0a0a;
+}
+
+::selection {
+  background-color: #0b2447;
+  color: #ffffff;
+}
+
+/* Hairline divider used across sections to echo catalog structure */
+.hairline {
+  border-color: rgba(41, 84, 58, 0.18);
+}
+
+/* Focus visibility kept crisp for accessibility, styled to fit palette */
+:focus-visible {
+  outline: 2px solid #29543a;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
