@@ -1,3 +1,5 @@
+![ZippyWall — página inicial do site](app/opengraph-image.png)
+
 # ZippyWall — Site e Catálogo Digital de Papel de Parede
 
 🌐 **No ar:** [zippywall.com.br](https://zippywall.com.br)
